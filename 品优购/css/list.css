@@ -1,0 +1,71 @@
+.header .sk {
+    position: absolute;
+    left: 190px;
+    top: 40px;
+    padding-left: 14px;
+    padding-top: 3px;
+    border-left: 1px solid #c81523;
+}
+
+.nav {
+    overflow: hidden;
+}
+
+.nav .w .sk_list {
+    float: left;
+}
+
+.nav .w .sk_list ul li {
+    float: left;
+}
+
+.nav .w .sk_list ul li a {
+    display: block;
+    padding: 0 30px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+    line-height: 47px;
+    text-align: center;
+}
+
+.nav .w .sk_con {
+    float: left;
+}
+
+.nav .w .sk_con ul li {
+    float: left;
+}
+
+.nav .w .sk_con ul li:last-child a::after {
+    content: '\e91e';
+    font-family: 'icomoon';
+}
+
+.nav .w .sk_con ul li a {
+    display: block;
+    padding: 0 20px;
+    line-height: 49px;
+    font-size: 14px;
+}
+
+.w .sk_container {
+    overflow: hidden;
+}
+
+.w .sk_container .sk_bd ul li {
+    float: left;
+    overflow: hidden;
+    margin-right: 13px;
+    width: 290px;
+    height: 460px;
+    border: 1px solid transparent;
+}
+
+.w .sk_container .sk_bd ul li:nth-child(4n) {
+    margin-right: 0;
+}
+
+.w .sk_container .sk_bd ul li:hover {
+    border: 1px solid #c81523;
+}
