@@ -1,6 +1,6 @@
 # 🛒 品优购商城 (PinYouGou Mall)
 
-> 一个基于纯 HTML + CSS 构建的电商网站前端项目，模拟了京东商城的购物体验。
+> 🔗 **在线预览**：[👉 点击访问品优购商城](https://mjq051224-maker.github.io/pinyougou/)
 
 ## 📖 项目简介
 
@@ -162,3 +162,4 @@ start index.html
 
 - 项目灵感来源于京东商城
 - 前端学习参考教材 / 课程
+
